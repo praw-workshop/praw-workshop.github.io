@@ -282,7 +282,7 @@ section:nth-of-type(even)::before {
 
 .ranking-table {
   width: 100%;
-  min-width: 540px;
+  min-width: 0;
   border-collapse: collapse;
   text-align: left;
 }
@@ -298,6 +298,8 @@ section:nth-of-type(even)::before {
 .ranking-table th,
 .ranking-table td {
   padding: 16px 20px;
+  text-align: left;
+  overflow-wrap: anywhere;
   border-bottom: 1px solid var(--border);
 }
 
@@ -746,17 +748,15 @@ footer p {
   color: #4b5563;
 }
 
-/* Gold */
+/* Top three ranked teams */
 .ranking-table tbody tr:nth-child(1) {
   background-color: #fff1b8;
 }
 
-/* Silver */
 .ranking-table tbody tr:nth-child(2) {
   background-color: #e8eaed;
 }
 
-/* Bronze */
 .ranking-table tbody tr:nth-child(3) {
   background-color: #efd5bd;
 }
