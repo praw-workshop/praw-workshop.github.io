@@ -267,6 +267,74 @@ section:nth-of-type(even)::before {
   color: var(--accent-dark);
 }
 
+.ranking-table-wrap {
+  max-width: 700px;
+  margin-top: 28px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.ranking-table-wrap:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.ranking-table {
+  width: 100%;
+  min-width: 540px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ranking-table caption {
+  padding: 18px 20px;
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.ranking-table th,
+.ranking-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.ranking-table thead {
+  background: var(--bg-soft);
+}
+
+.ranking-table tbody th {
+  font-weight: 400;
+}
+
+.ranking-table .ranking-score {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.ranking-table tbody .ranking-score {
+  white-space: nowrap;
+}
+
+.ranking-table .ranking-baseline {
+  background: var(--bg-soft);
+  color: #4b5563;
+}
+
+.ranking-table tbody tr:last-child th,
+.ranking-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 520px) {
+  .ranking-table th,
+  .ranking-table td {
+    padding: 12px;
+  }
+}
+
 /* =========================
    Info boxes
 ========================= */
@@ -650,49 +718,45 @@ footer p {
 }
 
 /* =========================
-   Deadline extension
+   Past deadlines
 ========================= */
 
-.deadline-banner {
-  padding: 12px 0;
-  background: var(--accent-dark);
-  color: #fff;
-  text-align: center;
-  font-size: 1rem;
+.date-row.past {
+  background: var(--bg-soft);
 }
 
-.deadline-banner a {
-  margin-left: 12px;
-  color: #fff;
-  text-decoration: underline;
-  font-weight: 600;
+.date-row.past strong {
+  color: #4b5563;
 }
 
-.date-row.highlight {
-  background: #fef3c7;
-  border-left: 4px solid #d97706;
-}
-
-.old-date {
-  margin-right: 10px;
-  color: var(--muted);
-  font-weight: 400;
-}
-
-.badge {
+.deadline-status {
+  display: inline-block;
   margin-left: 8px;
   padding: 2px 8px;
   border-radius: 999px;
-  background: #d97706;
-  color: #fff;
+  background: #e5e7eb;
+  color: #374151;
   font-size: 0.75rem;
-  font-style: normal;
   font-weight: 700;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
-.extended-note {
-  margin: 0 0 10px;
-  color: #b45309;
-  font-size: 1.1rem;
+.submission-status {
+  color: #4b5563;
+}
+
+/* Gold */
+.ranking-table tbody tr:nth-child(1) {
+  background-color: #fff1b8;
+}
+
+/* Silver */
+.ranking-table tbody tr:nth-child(2) {
+  background-color: #e8eaed;
+}
+
+/* Bronze */
+.ranking-table tbody tr:nth-child(3) {
+  background-color: #efd5bd;
 }

@@ -10,15 +10,6 @@
 </head>
 
 <body>
-  <div class="deadline-banner">
-    <div class="container">
-      <strong>Deadlines extended!</strong>
-      Submission: <strong>October 21</strong> ·
-      Notification: <strong>October 30</strong> ·
-      Camera-ready: <strong>November 20</strong>
-      <a href="#dates">See all dates</a>
-    </div>
-  </div>
   <header class="hero">
     <div class="container hero-inner">
 
@@ -174,8 +165,9 @@
       </p>
 
       <div class="info-box">
-        <p class="extended-note">
-          Submission deadline extended to <strong>October 21 '26</strong>
+        <p class="submission-status">
+          Paper submissions are closed.
+          Submission deadline: <s><time datetime="2026-10-21">October 21 '26</time></s>.
         </p>
         <strong>Submission portal: <a href="https://openreview.net/group?id=thecvf.com/WACV/2027/Workshop/PRAW">OpenReview</a></strong>
       </div>
@@ -190,9 +182,72 @@
 
       <div class="info-box">
         <strong>RetailAction Challenge</strong>
+        <p>The competition is closed.</p>
         <p>
-          <a href="https://www.kaggle.com/competitions/retail-action-challenge-praw-workshop-wacv-2027"> Join the Challenge! </a>
+          <a href="https://www.kaggle.com/competitions/retail-action-challenge-praw-workshop-wacv-2027">View the competition</a>
         </p>
+      </div>
+
+      <div class="ranking-table-wrap" role="region" aria-labelledby="ranking-caption" tabindex="0">
+        <table class="ranking-table">
+          <caption id="ranking-caption">Ranking</caption>
+          <thead>
+            <tr>
+              <th scope="col">Rank</th>
+              <th scope="col">Team</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <th scope="row">DX_DSHS</th>
+            </tr>
+            <tr>
+              <td>2</td>
+              <th scope="row">sadbodh</th>
+            </tr>
+            <tr>
+              <td>3</td>
+              <th scope="row">seantangth</th>
+            </tr>
+            <tr>
+              <td>4</td>
+              <th scope="row">Kaveh Safavigerdini</th>
+            </tr>
+            <tr>
+              <td>5</td>
+              <th scope="row">UCL - Ubiquitous Retail Group</th>
+            </tr>
+            <tr>
+              <td>6</td>
+              <th scope="row">Shashi Kiran C</th>
+            </tr>
+            <tr>
+              <td>7</td>
+              <th scope="row">MaxwellEQ</th>
+            </tr>
+            <tr>
+              <td>8</td>
+              <th scope="row">Samuel</th>
+            </tr>
+            <tr>
+              <td>9</td>
+              <th scope="row">Abr The masterpad</th>
+            </tr>
+            <tr>
+              <td>10</td>
+              <th scope="row">Himanshu Dhiman</th>
+            </tr>
+            <tr>
+              <td>11</td>
+              <th scope="row">Linsheng Wei</th>
+            </tr>
+            <tr class="ranking-baseline">
+              <td aria-label="Unranked">&ndash;</td>
+              <th scope="row">MViT-b DETR baseline (organizers)</th>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -201,45 +256,36 @@
 
       <div class="dates-table">
 
-        <div class="date-row highlight">
-          <span>Paper submission deadline <em class="badge">Extended</em></span>
-          <strong>
-            <s class="old-date">October 15 '26</s>
-            October 21 '26
-          </strong>
+        <div class="date-row past">
+          <span>Paper submission deadline <span class="deadline-status">Passed</span></span>
+          <strong><s><time datetime="2026-10-21">October 21 '26</time></s></strong>
         </div>
 
-        <div class="date-row highlight">
-          <span>Notification of acceptance <em class="badge">Extended</em></span>
-          <strong>
-            <s class="old-date">October 26 '26</s>
-            October 30 '26
-          </strong>
+        <div class="date-row past">
+          <span>Notification of acceptance <span class="deadline-status">Passed</span></span>
+          <strong><s><time datetime="2026-10-30">October 30 '26</time></s></strong>
         </div>
 
-        <div class="date-row highlight">
-          <span>Camera-ready deadline <em class="badge">Extended</em></span>
-          <strong>
-            <s class="old-date">November 02 '26</s>
-            November 20 '26
-          </strong>
+        <div class="date-row past">
+          <span>Camera-ready deadline <span class="deadline-status">Passed</span></span>
+          <strong><s><time datetime="2026-11-20">November 20 '26</time></s></strong>
         </div>
 
-        <div class="date-row">
-          <span>Challenge deadline</span>
-          <strong>October 25 '26</strong>
+        <div class="date-row past">
+          <span>Challenge deadline <span class="deadline-status">Passed</span></span>
+          <strong><s><time datetime="2026-10-25">October 25 '26</time></s></strong>
         </div>
 
         <div class="date-row">
           <span>Workshop</span>
-          <strong>January 04 (AM)</strong>
+          <strong><time datetime="2027-01-04">January 04 (AM), 2027</time></strong>
         </div>
 
       </div>
     </section>
 
     <section id="speakers">
-      <h2>Invited Speakers (Tentative)</h2>
+      <h2>Invited Speakers</h2>
 
       <div class="speaker-grid">
 
@@ -293,7 +339,7 @@
             alt="Tian Lan"
             class="speaker-photo"
           >
-          <h3>Tian Lan</h3>
+          <h3>Tian Lan (Tentative)</h3>
           <p class="affiliation">Amazon</p>
           <p class="talk-title">TBD</p>
         </article>
@@ -305,59 +351,55 @@
       <h2>Program</h2>
 
       <p>
-        PRAW 2027 will be a half-day workshop. The preliminary program includes:
+        PRAW 2027 will be a half-day workshop.
       </p>
 
       <div class="program-list">
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
+          <span class="program-time">08:30 – 08:40</span>
           <span class="program-text">Introduction</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Invited Speaker 1</span>
+          <span class="program-time">08:40 – 09:00</span>
+          <span class="program-text">Invited Speaker: Alessia Saggese</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Paper Session 1</span>
+          <span class="program-time">09:00 – 09:15</span>
+          <span class="program-text">Paper: Thinking Fast and Slow for Label-Free Open-Catalog Product Retrieval; Emmanuel Maminta, Rowel Atienza</span>
+        </div>
+        <div class="program-item">
+          <span class="program-time">09:15 – 09:35</span>
+          <span class="program-text">Invited Speaker: Dave Woollard</span>
         </div>
         <div class="program-item break">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Coffee Break</span>
+          <span class="program-time">09:35 – 10:15</span>
+          <span class="program-text">Coffee Break and Poster Session</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Invited Speaker 2</span>
+          <span class="program-time">10:15 – 10:35</span>
+          <span class="program-text">Invited Speaker: Vinod Kulathumani</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Invited Speaker 3</span>
+          <span class="program-time">10:35 – 10:50</span>
+          <span class="program-text">Paper: Structured Multi-Modal Prompting for Vision-Language Reasoning in Complex Retail Scenes: Out-of-Stock Prediction as a Case Study; Jiuhong Xiao, Abhay Doke, Vinod Kulathumani</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Paper Session 2</span>
+          <span class="program-time">10:50 – 11:10</span>
+          <span class="program-text">Invited Speaker: Arnab Dhua</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Invited Speaker 4</span>
+          <span class="program-time">11:10 – 11:40</span>
+          <span class="program-text">Challenge: Results, Presentations (1st, 2nd, 3rd ranked), Awards</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Challenge</span>
+          <span class="program-time">11:40 – 12:00</span>
+          <span class="program-text">Invited Speaker (Tentative): Tian Lan</span>
         </div>
         <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
-          <span class="program-text">Invited Speaker 5</span>
-        </div>
-        <div class="program-item">
-          <span class="program-time">00:00 – 00:00</span>
+          <span class="program-time">12:00 – 12:10</span>
           <span class="program-text">Conclusion</span>
         </div>
       </div>
-
-      <p class="small-note">
-        The detailed schedule and presentation times will be announced later.
-      </p>
     </section>
 
     <section id="committee">
