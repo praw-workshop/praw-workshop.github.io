@@ -789,3 +789,16 @@ footer p {
 @media (max-width: 800px) {
   .program-table { min-width: 720px; } /* scrolls horizontally on phones */
 }
+
+.program-table .row-challenge td,
+.program-table .row-challenge-head td {
+  border-bottom: 1px dashed #ddd;
+}
+.program-table tr.row-challenge:last-child td {
+  border-bottom: 1px solid #ccc; /* match your normal row border */
+}
+.program-table .remote {
+  font-size: 0.85em;
+  color: #666;
+  font-style: italic;
+}
